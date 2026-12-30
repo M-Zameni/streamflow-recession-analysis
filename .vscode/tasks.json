@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Install Dependencies (pip install -e .[dev])",
+      "type": "shell",
+      "command": "pip install -e \".[dev]\"",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Sample River Demo (18-Year Synthetic Station)",
+      "type": "shell",
+      "command": "python main.py --input-dir data/sample --results-dir results_sample --fast --keep-cycle-plots",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Pytest Smoke & Audit Suite",
+      "type": "shell",
+      "command": "pytest -v",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Regenerate Cohort Benchmark Figure",
+      "type": "shell",
+      "command": "python scripts/plot_cohort_synthesis.py",
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.debugpy",
+    "charliermarsh.ruff",
+    "yzhang.markdown-all-in-one",
+    "eamodio.gitlens",
+    "mechatroner.rainbow-csv"
+  ]
+}
